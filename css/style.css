@@ -1,0 +1,30 @@
+:root{--navy:#0a1f4d;--gold:#c9a24b;--bg:#f4f6fa;--fg:#14213d;--card:#ffffffcc}
+[data-t=dark]{--bg:#081126;--fg:#e8ecf5;--card:#13203fcc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--fg)}
+a{color:inherit}img{max-width:100%}
+header{position:sticky;top:0;z-index:5;display:flex;gap:14px;align-items:center;padding:12px 4vw;background:#0a1f4dd9;backdrop-filter:blur(14px);color:#fff}
+header a{text-decoration:none}.logo{font-weight:800;margin-right:auto;white-space:nowrap}.logo i{color:var(--gold)}
+header nav{display:flex;gap:14px;font-size:14px}nav a[aria-current]{color:var(--gold)}
+header button{background:none;border:0;color:inherit;font-size:17px;cursor:pointer}#menu{display:none}
+.hero{background:radial-gradient(circle at 80% 20%,#24488f,#0a1f4d 60%);background-size:cover;background-position:center;color:#fff;padding:48px 5vw}.big{min-height:80vh;display:grid;align-items:end}
+.glass{max-width:760px;padding:28px;border-radius:4px 40px;background:#ffffff14;border:1px solid #ffffff33;backdrop-filter:blur(10px)}
+h1{font-size:clamp(32px,6vw,68px);line-height:1.08;margin:0 0 12px}h2{font-size:30px;border-bottom:3px solid var(--gold);display:table;padding-bottom:4px}time{display:block;margin-top:14px;font-size:13px}
+main{max-width:1180px;margin:auto;padding:24px 5vw;min-height:40vh}section{margin:48px 0}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}.reveal.in{opacity:1;transform:none}
+.btn{display:inline-block;margin:6px 8px 6px 0;padding:11px 22px;border:1px solid var(--gold);border-radius:30px;background:var(--gold);color:#0a1f4d;font:700 14px inherit;text-decoration:none;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #c9a24b55}.ghost{background:none;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}.masonry{columns:3 240px}.masonry .card{break-inside:avoid;margin-bottom:18px}
+.card,.stats div,.info div,details,form,blockquote{background:var(--card);border-radius:14px;padding:18px;margin:0;box-shadow:0 8px 28px #0a1f4d14}
+.card{transition:.3s}.card:hover{transform:translateY(-6px)}.card a{display:block}blockquote img{display:block;width:220px;border-radius:10px;margin-bottom:12px}.card img{width:100%;height:170px;object-fit:cover;border-radius:10px;cursor:zoom-in}[hidden]{display:none!important}
+.ph{display:grid;place-content:center;height:150px;border-radius:10px;background:#8892a622;font-size:13px}
+.stats,.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.stats b{display:block;font-size:24px;color:var(--gold)}dt{font-weight:700}dd{margin:0}
+form{display:grid;gap:12px;max-width:640px;margin-bottom:16px}input,select,textarea{width:100%;padding:11px;margin-bottom:8px;border:1px solid #8892a677;border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.pre{white-space:pre-wrap}iframe{width:100%;height:340px;border:0;border-radius:14px;margin-top:16px}
+footer{background:var(--navy);color:#fff;padding:36px 5vw}footer nav{display:flex;flex-wrap:wrap;gap:14px}blockquote footer{background:none;color:inherit;padding:8px 0;font-weight:700}
+dialog{border:0;border-radius:14px;width:min(700px,92vw);background:var(--bg);color:var(--fg)}
+.float{position:fixed;right:16px;bottom:16px;display:grid;gap:8px}.float>*{width:46px;height:46px;border-radius:50%;border:0;background:var(--gold);color:#0a1f4d;display:grid;place-content:center;font-size:20px}
+.load{display:grid;place-content:center;height:100vh}
+.admin{display:grid;grid-template-columns:180px 1fr;gap:20px}aside{display:grid;align-content:start;gap:6px;background:var(--navy);padding:12px;border-radius:14px}aside button{background:none;border:0;color:#fff;text-align:left;padding:8px;cursor:pointer;text-transform:capitalize}aside .on{color:var(--gold)}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse}td{padding:10px;border-bottom:1px solid #8892a644}
+@media(max-width:1000px){#menu{display:block}header nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:16px;background:#0a1f4d}header nav.open{display:flex}}
+@media(max-width:700px){.admin{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
